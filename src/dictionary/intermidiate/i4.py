@@ -3,7 +3,7 @@
 # Your task: Find the student with the highest score and print their name
 # and score.
 
-scores = {'Amit': 85, 'Priya': 92, 'Rahul': 78, 'Sneha': 96, 'Vijay': 88}
+scores = {"Amit": 85, "Priya": 92, "Rahul": 78, "Sneha": 96, "Vijay": 88}
 
 highest_scorer = None
 highest_score = 0
